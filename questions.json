@@ -1,0 +1,232 @@
+{
+  "heading": "G6_Perfect continuous tense (mcqs)",
+  "topics": [
+    {
+      "heading": "Perfect continuous tense",
+      "questions": [
+  {
+    "questionNo": 1,
+    "question": ["Which tense is used in:<br> \"They have been playing in the park since noon\"?"],
+    "options": [
+      { "text": "Present perfect continuous" },
+      { "text": "Past perfect continuous" },
+      { "text": "Future perfect continuous" },
+      { "text": "Simple present" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 2,
+    "question": ["Fill in the blank:<br> \"By next summer, I _____ (learn) Spanish for two years.\""],
+    "options": [
+      { "text": "will have been learning" },
+      { "text": "have been learning" },
+      { "text": "had been learning" },
+      { "text": "am learning" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 3,
+    "question": ["Which sentence uses the past perfect continuous tense?"],
+    "options": [
+      { "text": "I am singing in the shower." },
+      { "text": "I had been singing in the shower when the water went cold." },
+      { "text": "I will be singing in the shower." },
+      { "text": "I sing in the shower." }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 4,
+    "question": ["Fill in the blank with the past perfect continuous tense: <br>\"She _____ (write) her story for three hours when her computer crashed.\""],
+    "options": [
+      { "text": "has been writing" },
+      { "text": "had been writing" },
+      { "text": "will have been writing" },
+      { "text": "is writing" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 5,
+    "question": ["Which tense shows an action that will start later and continue up to a specific time later?"],
+    "options": [
+      { "text": "Simple future" },
+      { "text": "Present perfect continuous" },
+      { "text": "Past perfect continuous" },
+      { "text": "Future perfect continuous" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 6,
+    "question": ["Fill in the blank with the present perfect continuous tense:<br> \"I _____ (wait) for the bus for 30 minutes now.\""],
+    "options": [
+      { "text": "am waiting" },
+      { "text": "have been waiting" },
+      { "text": "had been waiting" },
+      { "text": "will have been waiting" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 7,
+    "question": ["Which sentence is in the future perfect continuous tense?"],
+    "options": [
+      { "text": "I will run for an hour." },
+      { "text": "I had been running for an hour." },
+      { "text": "I have been running for an hour." },
+      { "text": "I will have been running for an hour by the time you arrive." }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 8,
+    "question": ["Fill in the blank with the past perfect continuous tense: <br>\"The children _____ (play) in the garden all afternoon when it started to rain.\""],
+    "options": [
+      { "text": "have been playing" },
+      { "text": "had been playing" },
+      { "text": "will have been playing" },
+      { "text": "are playing" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 9,
+    "question": ["Which tense is used to show an action that started in the past and continues now?"],
+    "options": [
+      { "text": "Past perfect continuous" },
+      { "text": "Present perfect" },
+      { "text": "Present perfect continuous" },
+      { "text": "Future perfect continuous" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 10,
+    "question": ["Fill in the blank with the future perfect continuous tense:<br> \"By the time the movie ends, we _____ (watch) it for three hours.\""],
+    "options": [
+      { "text": "will have been watching" },
+      { "text": "have been watching" },
+      { "text": "had been watching" },
+      { "text": "are watching" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 11,
+    "question": ["Which sentence uses the present perfect continuous tense correctly?"],
+    "options": [
+      { "text": "I am studying for my test all week." },
+      { "text": "I have studying for my test all week." },
+      { "text": "I have been studying for my test all week." },
+      { "text": "I had been studying for my test all week." }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 12,
+    "question": ["Fill in the blank with the past perfect continuous tense: <br>\"They _____ (work) on this project for six months when the deadline was extended.\""],
+    "options": [
+      { "text": "have been working" },
+      { "text": "had been working" },
+      { "text": "will have been working" },
+      { "text": "are working" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 13,
+    "question": ["Which tense is used in: \"By next week, I will have been living here for five years\"?"],
+    "options": [
+      { "text": "Present perfect continuous" },
+      { "text": "Past perfect continuous" },
+      { "text": "Future perfect continuous" },
+      { "text": "Simple future" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 14,
+    "question": ["Fill in the blank with the present perfect continuous tense:<br> \"She _____ (practise) the piano for two hours every day this month.\""],
+    "options": [
+      { "text": "is practising" },
+      { "text": "has been practising" },
+      { "text": "had been practising" },
+      { "text": "will have been practising" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 15,
+    "question": ["Which sentence is in the past perfect continuous tense?"],
+    "options": [
+      { "text": "I will have been reading for an hour." },
+      { "text": "I had been reading for an hour when you called." },
+      { "text": "I have been reading for an hour." },
+      { "text": "I am reading for an hour." }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 16,
+    "question": ["Fill in the blank:<br> \"By the time we reach the beach, we _____ (drive) for four hours.\""],
+    "options": [
+      { "text": "will drive" },
+      { "text": "have been driving" },
+      { "text": "will have been driving" },
+      { "text": "had been driving" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 17,
+    "question": ["Which tense is used to show an action that was ongoing before another action back in time?"],
+    "options": [
+      { "text": "Simple past" },
+      { "text": "Present perfect continuous" },
+      { "text": "Past perfect continuous" },
+      { "text": "Future perfect continuous" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 18,
+    "question": ["Fill in the blank with the present perfect continuous tense: <br>\"I _____ (try) to solve this puzzle for hours!\""],
+    "options": [
+      { "text": "am trying" },
+      { "text": "have been trying" },
+      { "text": "had been trying" },
+      { "text": "will have been trying" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 19,
+    "question": ["What does the phrasal verb \"come around\" mean in this sentence?<br> After a long discussion, my brother finally came around and agreed with us."],
+    "options": [
+      { "text": "He visited our house" },
+      { "text": "He changed his opinion" },
+      { "text": "He walked in a circle" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 20,
+    "question": ["Choose the correct meaning of the phrasal verb \"come between.\""],
+    "options": [
+      { "text": "To stand in the middle of two people" },
+      { "text": "To cause a problem in a relationship" },
+      { "text": "To help two people become friends" }
+    ],
+    "answer": 1
+  }
+]
+
+
+
+
+    }
+  ]
+}
